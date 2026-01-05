@@ -2,6 +2,8 @@
 
 This extension provides translation support for Visual Studio Code.
 
+![example](/example.png)
+
 Get from 
 [Marketplace](https://marketplace.visualstudio.com/items?itemName=cai-qichang.vsc-translation)
 
