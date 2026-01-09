@@ -1,5 +1,9 @@
 # Change Log
 
+## 1.0.9
+- Add screenshot in README.
+- Update dependencies.
+
 ## 1.0.8
 - Update dependencies.
 
