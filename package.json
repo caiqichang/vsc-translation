@@ -3,7 +3,7 @@
     "displayName": "vsc-translation",
     "description": "A translation extension for Visual Studio Code.",
     "publisher": "cai-qichang",
-    "version": "1.0.9",
+    "version": "1.1.0",
     "engines": {
         "vscode": "^1.107.0"
     },
@@ -61,24 +61,6 @@
                     "description": "Max size of history.",
                     "type": "number",
                     "default": 20
-                },
-                "translation.translation-api-provider": {
-                    "description": "Specifies the translation api provider. (Google or Microsoft)",
-                    "type": "string",
-                    "enum": [
-                        "Google",
-                        "Microsoft"
-                    ],
-                    "default": "Google"
-                },
-                "translation.voice-api-provider": {
-                    "description": "Specifies the voice api provider. (Google or Microsoft)",
-                    "type": "string",
-                    "enum": [
-                        "Google",
-                        "Microsoft"
-                    ],
-                    "default": "Google"
                 },
                 "translation.auto-translate-hovering": {
                     "description": "Enable/Disable translating the selected text when mouse hovering automatically.",

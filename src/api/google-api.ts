@@ -5,7 +5,7 @@ const apiDomain = "https://translate.googleapis.com"
 
 const translatePath = "/translate_a/single"
 const translateDefaultQuery = new Map<string, string | Array<string>>([
-    ["client", "gtx"],
+    ["client", "at"],
     ["dj", "1"],
     // input encoding
     ["ie", "utf8"],
@@ -17,7 +17,7 @@ const translateDefaultQuery = new Map<string, string | Array<string>>([
 
 const ttsPath = "/translate_tts"
 const ttsDefaultQuery = new Map<string, string | Array<string>>([
-    ["client", "gtx"],
+    ["client", "at"],
     // input encoding
     ["ie", "utf8"],
 ])

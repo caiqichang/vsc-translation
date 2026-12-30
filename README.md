@@ -9,7 +9,7 @@ Get from
 
 ## Features
 - Multiple languages translation support
-- Google and Microsoft translation API support
+- Google translation API support
 - Definitions and examples support (depend on translation API)
 - Pronunciation support
 - Bookmark support
@@ -38,12 +38,6 @@ Get from
 
   // Max size of history.
   "translation.max-history": 20,
-
-  // Specifies the translation api provider. (Google or Microsoft)
-  "translation.translation-api-provider": "Google",
-
-  // Specifies the voice api provider. (Google or Microsoft)
-  "translation.voice-api-provider": "Google"
 }
 ```
 

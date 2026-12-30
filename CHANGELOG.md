@@ -1,5 +1,9 @@
 # Change Log
 
+## 1.1.0
+- Fix Google translation api client parameter.
+- Remove Microsoft translation api.
+
 ## 1.0.9
 - Add screenshot in README.
 - Update dependencies.

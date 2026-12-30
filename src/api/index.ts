@@ -48,15 +48,11 @@ interface DefinitionEntry {
 }
 
 const translate = (item: TranslateItem): Promise<TranslateResult> => {
-    return (
-        common.getUserConfig<string>(common.ConfigKey.translationApiProvider) === "Microsoft" ? microsoftApi : googleApi
-    ).translate(item)
+    return googleApi.translate(item)
 }
 
 const tts = (item: TranslateItem): Promise<Buffer> => {
-    return (
-        common.getUserConfig<string>(common.ConfigKey.voiceApiProvider) === "Microsoft" ? microsoftApi : googleApi
-    ).tts(item)
+    return googleApi.tts(item)
 }
 
 export {
